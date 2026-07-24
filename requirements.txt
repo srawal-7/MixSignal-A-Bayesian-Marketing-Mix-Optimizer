@@ -1,0 +1,10 @@
+pymc
+numpy
+pandas
+arviz
+scikit-learn
+scipy
+statsmodels
+matplotlib
+seaborn
+pyreadr
